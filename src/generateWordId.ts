@@ -1,22 +1,31 @@
 import crypto from 'crypto';
 
-let wordOrderCounter = 0;
 // Fixed base so that IDs are stable across runs when word order doesn't change.
 const BASE_TIMESTAMP_MS = 1704067200000; // 2024-01-01T00:00:00.000Z
 
 /**
- * Generates a UUID v7 for each word in dictionary order.
- * UUID v7 embeds a millisecond timestamp in the high bits, so IDs are
- * lexicographically sortable by the order words were encountered — which is
- * the standard DynamoDB mechanism for ordering by date.
+ * Creates a word ID generator that produces deterministic UUID v7 values.
+ * Each call to the returned function increments an internal counter,
+ * ensuring IDs are lexicographically sortable in dictionary order.
  *
- * The random portion is derived from SHA-256 of the spellingsString so that
- * IDs are deterministic and stable across parser runs.
+ * UUID v7 embeds a millisecond timestamp in the high bits. The random
+ * portion is derived from SHA-256 of the spellingsString so that IDs
+ * are deterministic and stable across parser runs.
  */
+export function createWordIdGenerator(): (spellingsString: string) => string {
+  let counter = 0;
+
+  return function generateWordId(spellingsString: string): string {
+    const timestamp = BASE_TIMESTAMP_MS + counter;
+    counter++;
+    return generateUuidV7(timestamp, spellingsString);
+  };
+}
+
+// Default instance for backward compatibility.
+const defaultGenerator = createWordIdGenerator();
 export function generateWordId(spellingsString: string): string {
-  const timestamp = BASE_TIMESTAMP_MS + wordOrderCounter;
-  wordOrderCounter++;
-  return generateUuidV7(timestamp, spellingsString);
+  return defaultGenerator(spellingsString);
 }
 
 function generateUuidV7(timestampMs: number, spellingsString: string): string {

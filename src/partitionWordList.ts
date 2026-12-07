@@ -15,7 +15,7 @@ function getFirstLetter(spelling: string, currentFirstLetter: string): string {
   return currentFirstLetter;
 }
 
-export function partitionWordList(wordIdList: string[], wordIdToRawWord: Record<string, WordDataRaw>): {[index: string]: string[]} {
+export function partitionWordList(wordIdList: string[], wordIdToRawWord: Record<string, WordDataRaw>, verbose = false): {[index: string]: string[]} {
   let currentFirstLetter = 'A';
   let nameToWordIdPartition: {[index: string]: string[]} = {};
   let currentPartition: string[] = [];
@@ -47,10 +47,12 @@ export function partitionWordList(wordIdList: string[], wordIdToRawWord: Record<
 
   flushPartition(currentFirstLetter);
 
-  // Visually inspect the partition breakdown:
-  Object.keys(nameToWordIdPartition).forEach(partitionName => {
-    console.log(`${partitionName}: ${nameToWordIdPartition[partitionName].length}`);
-  });
+  // Log partition breakdown when verbose mode is enabled.
+  if (verbose) {
+    Object.keys(nameToWordIdPartition).forEach(partitionName => {
+      console.log(`${partitionName}: ${nameToWordIdPartition[partitionName].length}`);
+    });
+  }
 
   return nameToWordIdPartition;
 }

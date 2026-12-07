@@ -20,7 +20,12 @@ export function parseThesaurusWords(synonymSections: string[]): string[] {
     const blocks = section.split(/\n -- /);
 
     for (let i = 1; i < blocks.length; i++) {
-      const joinedBlock = blocks[i].replace(/\n/g, ' ').trim();
+      // Join lines: if a line ends with a hyphen, concatenate without space
+      // (handles hyphenated words split across line breaks like "faint-\nhearted").
+      const joinedBlock = blocks[i]
+        .replace(/-\n/g, '-')
+        .replace(/\n/g, ' ')
+        .trim();
 
       // Only take text before the first period to isolate the word list
       const firstPeriod = joinedBlock.indexOf('.');

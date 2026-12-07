@@ -122,6 +122,8 @@ A sorted array of lowercase thesaurus entries that could not be matched to any d
 - `items/{words,refs,spell,land}-NNN.jsonl`: one item per line, each with `pk`/`sk`, in shards under 25 MB.
 - `report.json`: review stats (section and usage counts, region sizes, largest items).
 
+Letter subsets: `--app-subsets FG` (the default; pass `''` for none) also writes `output/app-fg/`, the same export limited to words whose ID starts with F or G. The app's test stages load it because the full dictionary is slow to import. The subset is self-consistent: links to words outside it lose their `id`, refs/family/similar/base drop out-of-subset entries, the landscape is rebuilt from subset words only, and it gets its own content-hash version. `dataset.json` records `letters`.
+
 Word IDs in this export are the app's readable slugs (`HAPPY`, `MOUSE__MICE`), not the UUIDv7s used elsewhere in this README.
 Definition text is pre-linked (`Segment[]`). Usage examples and attributed quotes are split into their own sections, and usage
 markers become labels. Landscape regions are defined in `src/app/landscapeTaxonomy.ts`.

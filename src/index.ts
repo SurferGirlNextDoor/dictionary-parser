@@ -36,6 +36,7 @@ program
   .option('--skip-similarity', 'Skip the expensive similarity computation', false)
   .option('--skip-edges', 'Skip the edge list export', false)
   .option('--skip-app-export', 'Skip the app-template WordsTable export (output/app)', false)
+  .option('--app-subsets <letters>', 'Comma-separated letter subsets to also export for test stages, e.g. "FG" → output/app-fg', 'FG')
   .parse(process.argv);
 
 const opts = program.opts();
@@ -45,6 +46,10 @@ const verbose = opts.verbose;
 const skipSimilarity = opts.skipSimilarity;
 const skipEdges = opts.skipEdges;
 const skipAppExport = opts.skipAppExport;
+const appSubsets: string[] = String(opts.appSubsets ?? '')
+  .split(',')
+  .map((letters: string) => letters.trim())
+  .filter(Boolean);
 
 // Output file paths.
 const spellingsToWordIdsPathPrefix = `${outputDir}/spellingsToWordIds#`;
@@ -426,14 +431,10 @@ if (!skipAppExport) {
   console.log('Writing app export (output/app)...');
   const thesaurusFallback = new Map<string, string>();
   resolutionResult.resolved.forEach((r, lowered) => thesaurusFallback.set(lowered, r.wordId));
-  exportAppData({
-    outputDir,
-    wordIdList,
-    wordIdToRawWord,
-    wordIdToWordExport,
-    loweredWordToWordId,
-    thesaurusFallback,
-  });
+  const exportInput = { outputDir, wordIdList, wordIdToRawWord, wordIdToWordExport, loweredWordToWordId, thesaurusFallback };
+  exportAppData(exportInput);
+  // Self-consistent letter subsets for test stages (e.g. output/app-fg).
+  for (const letters of appSubsets) exportAppData({ ...exportInput, letters });
 } else {
   console.log('Skipping app export (--skip-app-export)');
 }

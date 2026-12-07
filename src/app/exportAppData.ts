@@ -9,6 +9,14 @@
  *   output/app/items/land-NNN.jsonl    LANDSCAPE / INDEX, LAND#{region} / META, LAND#{region} / W#{rank}
  *
  * Shards stay under ~25 MB so they can live in a git repository.
+ *
+ * With `letters` (e.g. "FG") the export is a self-consistent subset for test
+ * stages: only words whose app id starts with one of those letters, written to
+ * `output/app-{letters}/`. Links to words outside the subset lose their id
+ * (definition text becomes plain, thesaurus/see-also keep the spelling), and
+ * pointer lists (references, family, similar, base) drop them, so nothing in
+ * the subset points at a word that isn't loaded. Landscape regions, ranks,
+ * hero words and counts are built from the subset alone.
  */
 
 import crypto from 'crypto';
@@ -46,6 +54,13 @@ export interface AppExportInput {
   loweredWordToWordId: Map<string, string>;
   /** Extra thesaurus resolutions (lowered text → parser UUID) from resolveThesaurusWords. */
   thesaurusFallback: Map<string, string>;
+  /** Export only words whose app id starts with one of these letters (e.g. "FG"). Omit for the full dictionary. */
+  letters?: string;
+}
+
+/** Output folder name for an export: `app` for the full dictionary, `app-fg` for letters "FG". */
+export function appExportDirName(letters?: string): string {
+  return letters ? `app-${letters.toLowerCase()}` : 'app';
 }
 
 // ─── Sharded JSONL writer ────────────────────────────────────────────────────
@@ -121,7 +136,9 @@ function uniqueLinks(links: Link[]): Link[] {
 
 export function exportAppData(input: AppExportInput) {
   const { outputDir, wordIdList, wordIdToRawWord, wordIdToWordExport, loweredWordToWordId, thesaurusFallback } = input;
-  const appDir = path.join(outputDir, 'app');
+  const letters = input.letters?.toUpperCase();
+  if (letters !== undefined && !/^[A-Z]+$/.test(letters)) throw new Error(`Invalid app export letters "${input.letters}"`);
+  const appDir = path.join(outputDir, appExportDirName(letters));
   const itemsDir = path.join(appDir, 'items');
   fs.rmSync(appDir, { recursive: true, force: true });
   fs.mkdirSync(itemsDir, { recursive: true });
@@ -141,17 +158,24 @@ export function exportAppData(input: AppExportInput) {
     uuidToAppId.set(uuid, appId);
     spellingsToAppId.set(raw.spellingsString, appId);
   }
-  const toAppId = (uuid: string) => uuidToAppId.get(uuid);
+  /** Whether an app id is part of this export (always, for the full dictionary). */
+  const included = (appId: string | undefined): appId is string =>
+    appId !== undefined && (letters === undefined || letters.includes(appId[0]));
+  const toAppId = (uuid: string) => {
+    const id = uuidToAppId.get(uuid);
+    return included(id) ? id : undefined;
+  };
+  const exportedIds = letters === undefined ? wordIdList : wordIdList.filter(uuid => included(uuidToAppId.get(uuid)));
 
   const linkTo = (uuid: string | undefined): Link | undefined => {
     if (!uuid) return undefined;
-    const id = uuidToAppId.get(uuid);
+    const id = toAppId(uuid);
     return id ? { s: wordIdToRawWord[uuid].spellingsString, id } : undefined;
   };
   const tokenLinks = (tokens: WordToken[] | undefined, selfId: string): Link[] =>
     uniqueLinks((tokens ?? []).map(t => {
       const uuid = t.id ?? thesaurusFallback.get(t.text.toLowerCase());
-      const id = uuid ? uuidToAppId.get(uuid) : undefined;
+      const id = uuid ? toAppId(uuid) : undefined;
       return id && id !== selfId ? { s: t.text, id } : { s: t.text };
     }));
 
@@ -191,8 +215,8 @@ export function exportAppData(input: AppExportInput) {
   let linkedTokens = 0;
 
   // --- Pass 2: format, link, classify and write each word ---
-  console.log('  App export: formatting and writing words...');
-  for (const uuid of wordIdList) {
+  console.log(`  App export: formatting and writing ${exportedIds.length.toLocaleString()} words...`);
+  for (const uuid of exportedIds) {
     const raw = wordIdToRawWord[uuid];
     const word = wordIdToWordExport[uuid];
     const id = uuidToAppId.get(uuid)!;
@@ -220,7 +244,7 @@ export function exportAppData(input: AppExportInput) {
     // References: most important referencing words first, then batched.
     const refLinks: (Link & { tier: number; refCount: number })[] = word.references.flat().flatMap(spellings => {
       const refId = spellingsToAppId.get(spellings);
-      if (!refId) return [];
+      if (!included(refId)) return [];
       const refWord = wordIdToWordExport[appIdToUuid.get(refId)!];
       return [{ s: spellings, id: refId, tier: refWord.frequencyTier ?? 5, refCount: refWord.referenceCount }];
     });
@@ -357,11 +381,14 @@ export function exportAppData(input: AppExportInput) {
     ...datasetKeys(),
     version: hash.digest('hex').slice(0, 16),
     schemaVersion: APP_SCHEMA_VERSION,
-    wordCount: wordIdList.length,
+    wordCount: exportedIds.length,
     itemCounts,
   };
   const files = Object.values(writers).flatMap(w => w.files);
-  fs.writeFileSync(path.join(appDir, 'dataset.json'), JSON.stringify({ dataset, files }, null, 2));
+  fs.writeFileSync(
+    path.join(appDir, 'dataset.json'),
+    JSON.stringify({ dataset, files, ...(letters && { letters }) }, null, 2),
+  );
 
   const regionSizes = metaItems.map(m => [m.id, m.wordCount] as [string, number]).sort((a, b) => b[1] - a[1]);
   const report = {
@@ -375,7 +402,7 @@ export function exportAppData(input: AppExportInput) {
   };
   fs.writeFileSync(path.join(appDir, 'report.json'), JSON.stringify(report, null, 2));
 
-  console.log(`  App export: ${dataset.wordCount.toLocaleString()} words, version ${dataset.version}`);
+  console.log(`  App export (${appExportDirName(letters)}): ${dataset.wordCount.toLocaleString()} words, version ${dataset.version}`);
   Object.entries(itemCounts).forEach(([k, n]) => console.log(`    ${k}: ${n.toLocaleString()} items`));
   console.log(`    ${metaItems.length} landscape regions; ${linkedTokens.toLocaleString()} linked tokens`);
   return report;

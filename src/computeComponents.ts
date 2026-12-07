@@ -90,6 +90,13 @@ export function computeComponents(
         union(parent, rank, wordId, token.id);
       }
     }
+
+    // Edge from the centralized base-form lookup (derivedFromId).
+    // Connects words whose definitions alone don't resolve to any entry.
+    if (word.derivedFromId && word.derivedFromId !== wordId) {
+      ensureId(word.derivedFromId);
+      union(parent, rank, wordId, word.derivedFromId);
+    }
   }
 
   // Label components in dictionary order; the first word's component gets 1.

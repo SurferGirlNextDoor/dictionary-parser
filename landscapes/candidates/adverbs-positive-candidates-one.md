@@ -1,0 +1,15 @@
+- best
+- bright
+- chance
+- clean
+- clear
+- dear
+- fair
+- free
+- good
+- like
+- straight
+- sweet
+- swift
+- true
+- yes

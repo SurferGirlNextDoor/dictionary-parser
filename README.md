@@ -112,6 +112,22 @@ A sorted array of lowercase thesaurus entries that could not be matched to any d
 ]
 ```
 
+## App export (`output/app/`)
+
+`npm run parse` ends by writing the exact DynamoDB items the app-template WordsTable importer loads
+(skip with `--skip-app-export`). See `src/app/appDataTypes.ts` for the item contract and app-template
+`specs/DictionaryParserUpdateV2.md` for how the app uses it.
+
+- `dataset.json`: the `SYSTEM/DATASET` item (content-hash version, counts) and the shard list. The importer writes this item last.
+- `items/{words,refs,spell,land}-NNN.jsonl`: one item per line, each with `pk`/`sk`, in shards under 25 MB.
+- `report.json`: review stats (section and usage counts, region sizes, largest items).
+
+Word IDs in this export are the app's readable slugs (`HAPPY`, `MOUSE__MICE`), not the UUIDv7s used elsewhere in this README.
+Definition text is pre-linked (`Segment[]`). Usage examples and attributed quotes are split into their own sections, and usage
+markers become labels. Landscape regions are defined in `src/app/landscapeTaxonomy.ts`.
+
+> Note: the sections above this one predate the token-lookup change. `UI_IMPLEMENTATION.md` and `src/wordDataTypes.ts` describe the current `wordDisplayData` shape.
+
 ---
 
 ## Word IDs

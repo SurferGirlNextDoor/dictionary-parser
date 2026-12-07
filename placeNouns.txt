@@ -1,0 +1,374 @@
+ 9 DOME         syl:1 tier:3 [defn-opens-as-place,architecture,french,italian,common] A building; a house; an edifice; -- used chiefly in poetry. Approach the dome, the social banqu
+ 9 BELVEDERE    syl:3 tier:5 [defn-opens-as-place,architecture,french,italian,common] A small building, or a part of a building, more or less open, constructed in a place commanding
+ 8 GAIN         syl:1 tier:2 [defn-opens-as-place,architecture,french,common] A square or beveled notch cut out of a girder, binding joist, or other timber which supports a 
+ 8 JOINT        syl:1 tier:2 [defn-opens-as-place,architecture,french,common] The place or part where two things or parts are joined or united; the union of two or more smoo
+ 8 SEKES        syl:1 tier:5 [defn-opens-as-place,architecture,french,common] A place in a pagan temple in which the images of the deities were inclosed.
+ 8 PIAZZA       syl:2 tier:5 [defn-opens-as-place,architecture,italian,common] An open square in a European town, especially an Italian town; hence (Arch.), an arcaded and ro
+ 8 ESTRADE      syl:2 tier:5 [place-where,architecture,french,spanish,common] A portion of the floor of a room raised above the general level, as a place for a bed or a thro
+ 8 PORTICO      syl:2 tier:4 [defn-opens-as-place,architecture,italian,common] A colonnade or covered ambulatory, especially in classical styles of architecture; usually, a c
+ 8 PRONAOS      syl:2 tier:5 [defn-opens-as-place,architecture,french,common] The porch or vestibule of a temple.
+ 8 BERRETTA     syl:2 tier:4 [defn-opens-as-place,french,italian,spanish,common] A square cap worn by ecclesiastics of the Roman Catholic Church. A cardinal's berretta is scarl
+ 8 PARADISE     syl:2 tier:3 [defn-opens-as-place,architecture,french,common] The garden of Eden, in which Adam and Eve were placed after their creation.
+ 8 TRIFORIUM    syl:3 tier:5 [defn-opens-as-place,architecture,french,common] The gallery or open space between the vaulting and the roof of the aisles of a church, often fo
+ 7 COT          syl:1 tier:3 [defn-opens-as-place,architecture,common] A small house; a cottage or hut. The sheltered cot, the cultivated farm. Goldsmith.
+ 7 ANDRON       syl:2 tier:5 [defn-opens-as-place,architecture,common] The apartment appropriated for the males. This was in the lower part of the house.
+ 7 DENTIL       syl:2 tier:4 [defn-opens-as-place,architecture,common] A small square block or projection in cornices, a number of which are ranged in an ornamental b
+ 7 GALILEE      syl:2 tier:4 [defn-opens-as-place,architecture,common] A porch or waiting room, usually at the west end of an abbey church, where the monks collected 
+ 7 MATANZA      syl:2 tier:5 [defn-opens-as-place,french,spanish,common] A place where animals are slaughtered for their hides and tallow. [Western U. S.]
+ 7 QUADREL      syl:2 tier:5 [defn-opens-as-place,french,italian,common] A square piece of turf or peat. [Prov. Eng.]
+ 7 PROPYLON     syl:2 tier:5 [defn-opens-as-place,architecture,common] The porch, vestibule, or entrance of an edifice.
+ 7 APARTMENT    syl:2 tier:2 [defn-opens-as-place,french,italian,common] A room in a building; a division in a house, separated from others by partitions. Fielding.
+ 7 SANCTUARY    syl:3 tier:3 [place-where,architecture,french,common] A sacred place; a consecrated spot; a holy and inviolable site. Hence, specifically: (a) The mo
+ 6 LONE         syl:1 tier:4 [defn-opens-as-place,french,common] A lane. See Loanin. [Prov. Eng.]
+ 6 MART         syl:1 tier:4 [defn-opens-as-place,french,common] A market. Where has commerce such a mart . . . as London Cowper.
+ 6 PNYX         syl:1 tier:5 [defn-opens-as-place,french,common] The place at Athens where the meetings of the people were held for making decrees, etc.
+ 6 PYLA         syl:2 tier:5 [defn-opens-as-place,french,common] The passage between the iter and optocoele in the brain. B. G. Wilder.
+ 6 SITE         syl:1 tier:3 [defn-opens-as-place,french,common] The place where anything is fixed; situation; local position; as, the site of a city or of a ho
+ 6 ALURE        syl:2 tier:5 [defn-opens-as-place,french,common] A walk or passage; -- applied to passages of various kinds. The sides of every street were cove
+ 6 AMICE        syl:2 tier:4 [defn-opens-as-place,french,common] A square of white linen worn at first on the head, but now about the neck and shoulders, by pri
+ 6 CABIN        syl:2 tier:3 [defn-opens-as-place,french,common] A cottage or small house; a hut. Swift. A hunting cabin in the west. E. Everett.
+ 6 DAIRY        syl:2 tier:4 [defn-opens-as-place,french,common] The place, room, or house where milk is kept, and converted into butter or cheese. What stores 
+ 6 DEPOT        syl:2 tier:5 [defn-opens-as-place,french,common] A place of deposit storing of goods; a warehouse; a storehouse. The islands of Guernsey and Jer
+ 6 FORGE        syl:1 tier:3 [defn-opens-as-place,french,common] A place or establishment where iron or other metals are wrought by heating and hammering; espec
+ 6 GLADE        syl:1 tier:4 [defn-opens-as-place,french,common] An open passage through a wood; a grassy open or cleared space in a forest. There interspersed 
+ 6 LODGE        syl:1 tier:3 [defn-opens-as-place,french,common] A shelter in which one may rest; as: (a) A shed; a rude cabin; a hut; as, an Indian's lodge. Ch
+ 6 MANSE        syl:1 tier:5 [defn-opens-as-place,french,common] A dwelling house, generally with land attached.
+ 6 PLAZA        syl:2 tier:5 [defn-opens-as-place,spanish,common] A public square in a city or town.
+ 6 APIARY       syl:3 tier:5 [defn-opens-as-place,french,common] A place where bees are kept; a stand or shed for bees; a beehouse.
+ 6 ARMORY       syl:2 tier:4 [defn-opens-as-place,french,common] A place where arms and instruments of war are deposited for safe keeping.
+ 6 AVIARY       syl:3 tier:4 [defn-opens-as-place,french,common] A house, inclosure, large cage, or other place, for keeping birds confined; a bird house. Linco
+ 6 CELLAR       syl:2 tier:3 [defn-opens-as-place,french,common] A room or rooms under a building, and usually below the surface of the ground, where provisions
+ 6 CHURCH       syl:1 tier:1 [defn-opens-as-place,french,common] A building set apart for Christian worship.
+ 6 CORRAL       syl:2 tier:5 [place-where,french,spanish,common] A pen for animals; esp., an inclosure made with wagons, by emigrants in the vicinity of hostile
+ 6 HOSTEL       syl:2 tier:4 [defn-opens-as-place,french,common] An inn. [Archaic] Poe. So pass I hostel, hall, and grange. Tennyson.
+ 6 IMARET       syl:2 tier:5 [defn-opens-as-place,french,common] A lodging house for Mohammedan pilgrims. Moore.
+ 6 LANARY       syl:2 tier:5 [defn-opens-as-place,french,common] A place for storing wool.
+ 6 PALACE       syl:2 tier:3 [defn-opens-as-place,french,common] The residence of a sovereign, including the lodgings of high officers of state, and rooms for b
+ 6 PANTRY       syl:2 tier:4 [defn-opens-as-place,french,common] An apartment or closet in which bread and other provisions are kept.
+ 6 PRISON       syl:2 tier:2 [defn-opens-as-place,french,common] A place where persons are confined, or restrained of personal liberty; hence, a place or state 
+ 6 SMITHY       syl:2 tier:4 [defn-opens-as-place,french,common] The workshop of a smith, esp. a blacksmith; a smithery; a stithy. [Written also smiddy.] Under 
+ 6 SPENCE       syl:1 tier:4 [defn-opens-as-place,french,common] A place where provisions are kept; a buttery; a larder; a pantry. Chiefly Brit. dial. [MW10] In
+ 6 TILERY       syl:2 tier:5 [defn-opens-as-place,french,common] A place where tiles are made or burned; a tile kiln.
+ 6 TOPHET       syl:2 tier:5 [defn-opens-as-place,french,common] A place lying east or southeast of Jerusalem, in the valley of Hinnom. [Written also Topheth.] 
+ 6 VESTRY       syl:2 tier:4 [defn-opens-as-place,french,common] A room appendant to a church, in which sacerdotal vestments and sacred utensils are sometimes k
+ 6 ALMONRY      syl:2 tier:4 [defn-opens-as-place,french,common] The place where an almoner resides, or where alms are distributed.
+ 6 BROTHEL      syl:2 tier:4 [defn-opens-as-place,french,common] A house of lewdness or ill fame; a house frequented by prostitutes; a bawdyhouse.
+ 6 CALVARY      syl:2 tier:5 [defn-opens-as-place,french,common] The place where Christ was crucified, on a small hill outside of Jerusalem. Luke xxiii. 33.
+ 6 COUPURE      syl:2 tier:5 [defn-opens-as-place,french,common] A passage cut through the glacis to facilitate sallies by the besieged. Wilhelm.
+ 6 EDIFICE      syl:2 tier:3 [defn-opens-as-place,french,common] A building; a structure; an architectural fabric; -- chiefly applied to elegant houses, and oth
+ 6 ELYSIUM      syl:2 tier:5 [defn-opens-as-place,french,common] A dwelling place assigned to happy souls after death; the seat of future happiness; Paradise.
+ 6 NUNNERY      syl:2 tier:4 [defn-opens-as-place,french,common] A house in which nuns reside; a cloister or convent in which women reside for life, under relig
+ 6 ORATORY      syl:3 tier:4 [defn-opens-as-place,french,common] A place of orisons, or prayer; especially, a chapel or small room set apart for private devotio
+ 6 EMPORIUM     syl:3 tier:5 [defn-opens-as-place,french,common] A place of trade; a market place; a mart; esp., a city or town with extensive commerce; the com
+ 6 HOSTELRY     syl:2 tier:5 [defn-opens-as-place,french,common] An inn; a lodging house. [Archaic] Chaucer. "Homely brought up in a rude hostelry." B. Jonson. 
+ 6 KERCHIEF     syl:2 tier:4 [defn-opens-as-place,french,common] A square of fine linen worn by women as a covering for the head; hence, anything similar in for
+ 6 MESSUAGE     syl:2 tier:5 [defn-opens-as-place,french,common] A dwelling house, with the adjacent buildings and curtilage, and the adjoining lands appropriat
+ 6 ORANGERY     syl:3 tier:5 [defn-opens-as-place,french,common] A place for raising oranges; a plantation of orange trees.
+ 6 PRESIDIO     syl:3 tier:5 [defn-opens-as-place,spanish,common] A place of defense; a fortress; a garrison; a fortress; a garrison or guardhouse.
+ 6 SACRISTY     syl:2 tier:4 [defn-opens-as-place,french,common] A apartment in a church where the sacred utensils, vestments, etc., are kept; a vestry.
+ 6 SCULLERY     syl:2 tier:5 [defn-opens-as-place,french,common] A place where dishes, kettles, and culinary utensils, are cleaned and kept; also, a room attach
+ 6 VIVARIUM     syl:3 tier:5 [defn-opens-as-place,french,common] A place artificially arranged for keeping or raising living animals, as a park, a pond, an aqua
+ 6 CURTILAGE    syl:2 tier:5 [defn-opens-as-place,french,common] A yard, courtyard, or piece of ground, included within the fence surrounding a dwelling house. 
+ 6 GYMNASIUM    syl:3 tier:4 [defn-opens-as-place,french,common] A place or building where athletic exercises are performed; a school for gymnastics.
+ 6 PRYTANEUM    syl:3 tier:5 [defn-opens-as-place,french,common] A public building in certain Greek cities; especially, a public hall in Athens regarded as the 
+ 6 REPERTORY    syl:3 tier:5 [defn-opens-as-place,french,common] A place in which things are disposed in an orderly manner, so that they can be easily found, as
+ 6 RESERVOIR    syl:3 tier:3 [defn-opens-as-place,french,common] A place where anything is kept in store; especially, a place where water is collected and kept 
+ 6 VENTIDUCT    syl:2 tier:5 [defn-opens-as-place,french,common] A passage for wind or air; a passage or pipe for ventilating apartments. Gwilt.
+ 6 CONSISTORY   syl:3 tier:4 [place-where,french,italian,common] Primarily, a place of standing or staying together; hence, any solemn assembly or council. To c
+ 6 GLYPTOTHECA  syl:3 tier:5 [defn-opens-as-place,french,common] A building or room devoted to works of sculpture.
+ 5 ERF          syl:1 tier:5 [defn-opens-as-place,common] A garden plot, usually about half an acre. [Cape Colony]
+ 5 HUT          syl:1 tier:3 [defn-opens-as-place,common] A small house, hivel, or cabin; a mean lodge or dwelling; a slightly built or temporary structu
+ 5 KEN          syl:1 tier:4 [defn-opens-as-place,common] A house; esp., one which is a resort for thieves. [Slang, Eng.]
+ 5 BARN         syl:1 tier:3 [defn-opens-as-place,common] A covered building used chiefly for storing grain, hay, and other productions of a farm. In the
+ 5 CASA         syl:2 tier:4 [defn-opens-as-place,common] A house or mansion. [Sp. Amer. & Phil. Islands]
+ 5 DOSS         syl:1 tier:5 [defn-opens-as-place,common] A place to sleep in; a bed; hence, sleep. [Slang]
+ 5 EDEN         syl:2 tier:4 [defn-opens-as-place,common] The garden where Adam and Eve first dwelt; hence, a delightful region or residence.
+ 5 FORD         syl:1 tier:3 [defn-opens-as-place,common] A place in a river, or other water, where it may passed by man or beast on foot, by wading. He 
+ 5 GAOL         syl:1 tier:4 [defn-opens-as-place,common] A place of confinement, especially for minor offenses or provisional imprisonment; a jail. [Pre
+ 5 HALL         syl:1 tier:1 [defn-opens-as-place,common] A building or room of considerable size and stateliness, used for public purposes; as, Westmins
+ 5 HELL         syl:1 tier:3 [defn-opens-as-place,common] The place of the dead, or of souls after death; the grave; -- called in Hebrew sheol, and by th
+ 5 ITER         syl:2 tier:4 [defn-opens-as-place,common] A passage; esp., the passage between the third and fourth ventricles in the brain; the aqueduct
+ 5 KAWN         syl:1 tier:5 [defn-opens-as-place,common] A inn. [Turkey] See Khan.
+ 5 KIVA         syl:2 tier:5 [defn-opens-as-place,common] A large chamber built under, or in, the houses of a Pueblo village, used as an assembly room in
+ 5 LAIR         syl:1 tier:4 [defn-opens-as-place,common] A place in which to lie or rest; especially, the bed or couch of a wild beast.
+ 5 MEWS         syl:1 tier:5 [defn-opens-as-place,common] An alley where there are stables; a narrow passage; a confined place. [Eng.] Mr. Turveydrop's g
+ 5 OVEN         syl:2 tier:3 [defn-opens-as-place,common] A place arched over with brick or stonework, and used for baking, heating, or drying; hence, an
+ 5 SEAT         syl:1 tier:2 [defn-opens-as-place,common] The place or thing upon which one sits; hence; anything made to be sat in or upon, as a chair, 
+ 5 SNOW         syl:1 tier:2 [defn-opens-as-place,common] A square-rigged vessel, differing from a brig only in that she has a trysail mast close abaft t
+ 5 BARTH        syl:1 tier:5 [defn-opens-as-place,common] A place of shelter for cattle. [Prov. Eng.] Halliwell.
+ 5 BEILD        syl:1 tier:5 [defn-opens-as-place,common] A place of shelter; protection; refuge. [Scot. & Prov. Eng.] [Also written bield and beeld.] Th
+ 5 BIELD        syl:1 tier:5 [defn-opens-as-place,common] A shelter. Same as Beild. [Scot.]
+ 5 BOOTH        syl:1 tier:3 [defn-opens-as-place,common] A house or shed built of boards, boughs, or other slight materials, for temporary occupation. C
+ 5 FORUM        syl:2 tier:4 [defn-opens-as-place,common] A market place or public place in Rome, where causes were judicially tried, and orations delive
+ 5 HOTEL        syl:2 tier:4 [defn-opens-as-place,common] A house for entertaining strangers or travelers; an inn or public house, of the better class.
+ 5 INLET        syl:2 tier:4 [defn-opens-as-place,common] A passage by which an inclosed place may be entered; a place of ingress; entrance. Doors and wi
+ 5 LOCUS        syl:2 tier:4 [defn-opens-as-place,common] A place; a locality.
+ 5 SALON        syl:2 tier:5 [defn-opens-as-place,common] An apartment for the reception of company; hence, in the plural, faschionable parties; circles 
+ 5 SHAWL        syl:1 tier:4 [defn-opens-as-place,common] A square or oblong cloth of wool, cotton, silk, or other textile or netted fabric, used, especi
+ 5 SHEOL        syl:1 tier:5 [defn-opens-as-place,common] The place of departed spirits; Hades; also, the grave. For thou wilt not leave my soul to sheel
+ 5 AIRING       syl:2 tier:5 [defn-opens-as-place,common] A walk or a ride in the open air; a short excursion for health's sake.
+ 5 ASYLUM       syl:2 tier:4 [defn-opens-as-place,common] A sanctuary or place of refuge and protection, where criminals and debtors found shelter, and f
+ 5 BARWAY       syl:2 tier:5 [defn-opens-as-place,common] A passage into a field or yard, closed by bars made to take out of the posts.
+ 5 BEDLAM       syl:2 tier:4 [defn-opens-as-place,common] A place appropriated to the confinement and care of the insane; a madhouse. Abp. Tillotson.
+ 5 BETHEL       syl:2 tier:5 [defn-opens-as-place,common] A place of worship; a hallowed spot. S. F. Adams.
+ 5 CAMERA       syl:2 tier:3 [defn-opens-as-place,common] A chamber, or instrument having a chamber. Specifically: The camera obscura when used in photog
+ 5 CASERN       syl:2 tier:5 [defn-opens-as-place,common] A lodging for soldiers in garrison towns, usually near the rampart; barracks. Bescherelle.
+ 5 CLOSET       syl:2 tier:4 [defn-opens-as-place,common] A small room or apartment for retirement; a room for privacy. A chair-lumbered closet, just twe
+ 5 GARAGE       syl:2 tier:5 [defn-opens-as-place,common] A place for housing automobiles.
+ 5 INFARE       syl:2 tier:5 [defn-opens-as-place,common] A house-warming; especially, a reception, party, or entertainment given by a newly married coup
+ 5 INTAKE       syl:2 tier:5 [defn-opens-as-place,common] The place where water or air is taken into a pipe or conduit; -- opposed to outlet.
+ 5 LARDER       syl:2 tier:4 [defn-opens-as-place,common] A room or place where meat and other articles of food are kept before they are cooked. Shak.
+ 5 LOCALE       syl:2 tier:5 [defn-opens-as-place,common] A place, spot, or location.
+ 5 LOCKUP       syl:2 tier:4 [defn-opens-as-place,common] A place where persons under arrest are temporarily locked up; a watchhouse.
+ 5 LYCEUM       syl:2 tier:4 [defn-opens-as-place,common] A place of exercise with covered walks, in the suburbs of Athens, where Aristotle taught philos
+ 5 MORGUE       syl:1 tier:5 [defn-opens-as-place,common] A place where the bodies of persons found dead are exposed, that they may be identified, or cla
+ 5 OUTLET       syl:2 tier:3 [defn-opens-as-place,common] The place or opening by which anything is let out; a passage out; an exit; a vent. Receiving al
+ 5 OWLERY       syl:2 tier:5 [defn-opens-as-place,common] An abode or a haunt of owls.
+ 5 PARLOR       syl:2 tier:4 [defn-opens-as-place,common] A room for business or social conversation, for the reception of guests, etc. Specifically: (a)
+ 5 ROPERY       syl:2 tier:5 [defn-opens-as-place,common] A place where ropes are made.
+ 5 ROSERY       syl:2 tier:5 [defn-opens-as-place,common] A place where roses are cultivated; a nursery of roses. See Rosary, 1.
+ 5 STAITH       syl:1 tier:5 [defn-opens-as-place,common] A landing place; an elevated staging upon a wharf for discharging coal, etc., as from railway c
+ 5 STAPLE       syl:3 tier:4 [place-where,french,common] A settled mart; an emporium; a city or town to which merchants brought commodities for sale or 
+ 5 TAVERN       syl:2 tier:4 [defn-opens-as-place,common] A public house where travelers and other transient guests are accomodated with rooms and meals;
+ 5 TAWERY       syl:2 tier:5 [defn-opens-as-place,common] A place where skins are tawed.
+ 5 WINERY       syl:2 tier:5 [defn-opens-as-place,common] A place where grapes are converted into wine.
+ 5 ACADEMY      syl:3 tier:3 [defn-opens-as-place,common] A garden or grove near Athens (so named from the hero Academus), where Plato and his followers 
+ 5 AILETTE      syl:2 tier:5 [defn-opens-as-place,common] A small square shield, formerly worn on the shoulders of knights, -- being the prototype of the
+ 5 ATELIER      syl:3 tier:5 [defn-opens-as-place,common] A workshop; a studio.
+ 5 AUBERGE      syl:2 tier:5 [defn-opens-as-place,common] An inn. Beau. & Fl.
+ 5 BARMOTE      syl:2 tier:5 [defn-opens-as-place,common] A court held in Derbyshire, in England, for deciding controversies between miners. Blount.
+ 5 BARROOM      syl:2 tier:4 [defn-opens-as-place,common] A room containing a bar or counter at which liquors are sold.
+ 5 BEDROOM      syl:2 tier:5 [defn-opens-as-place,common] A room or apartment intended or used for a bed; a lodging room.
+ 5 BEDSITE      syl:2 tier:5 [defn-opens-as-place,common] A recess in a room for a bed. Of the three bedrooms, two have fireplaces, and all are of fair s
+ 5 BINDERY      syl:2 tier:5 [defn-opens-as-place,common] A place where books, or other articles, are bound; a bookbinder's establishment.
+ 5 BOILERY      syl:2 tier:5 [defn-opens-as-place,common] A place and apparatus for boiling, as for evaporating brine in salt making.
+ 5 BOUDOIR      syl:2 tier:5 [defn-opens-as-place,common] A small room, esp. if pleasant, or elegantly furnished, to which a lady may retire to be alone,
+ 5 CANNERY      syl:2 tier:5 [defn-opens-as-place,common] A place where the business of canning fruit, meat, etc., is carried on. [U. S.]
+ 5 CHARNEL      syl:2 tier:4 [place-where,french,common] Containing the bodies of the dead. "Charnel vaults." Milton. Charnel house, a tomb, vault, ceme
+ 5 COTTAGE      syl:2 tier:3 [defn-opens-as-place,common] A small house; a cot; a hut.
+ 5 COURCHE      syl:1 tier:5 [defn-opens-as-place,common] A square piece of linen used formerly by women instead of a cap; a kerchief. [Scot.] [Written a
+ 5 DOGHOLE      syl:2 tier:5 [defn-opens-as-place,common] A place fit only for dogs; a vile, mean habitation or apartment. Dryden.
+ 5 DOORWAY      syl:2 tier:4 [defn-opens-as-place,common] The passage of a door; entrance way into a house or a room.
+ 5 DUDDERY      syl:2 tier:5 [defn-opens-as-place,common] A place where rags are bought and kept for sale. [Eng.]
+ 5 FACTORY      syl:2 tier:4 [defn-opens-as-place,common] A house or place where factors, or commercial agents, reside, to transact business for their em
+ 5 FERNERY      syl:2 tier:5 [defn-opens-as-place,common] A place for rearing ferns.
+ 5 FOOTWAY      syl:2 tier:4 [defn-opens-as-place,common] A passage for pedestrians only.
+ 5 FULLERY      syl:2 tier:5 [defn-opens-as-place,common] The place or the works where the fulling of cloth is carried on.
+ 5 GANGWAY      syl:2 tier:4 [defn-opens-as-place,common] A passage or way into or out of any inclosed place; esp., a temporary way of access formed of p
+ 5 GATEWAY      syl:2 tier:4 [defn-opens-as-place,common] A passage through a fence or wall; a gate; also, a frame, arch, etc., in which a gate in hung, 
+ 5 GINSHOP      syl:2 tier:5 [defn-opens-as-place,common] A shop or barroom where gin is sold as a beverage. [Colloq.]
+ 5 GOOSERY      syl:2 tier:5 [defn-opens-as-place,common] A place for keeping geese.
+ 5 GRAPERY      syl:2 tier:5 [defn-opens-as-place,common] A building or inclosure used for the cultivation of grapes.
+ 5 GUNROOM      syl:2 tier:5 [defn-opens-as-place,common] An apartment on the after end of the lower gun deck of a ship of war, usually occupied as a mes
+ 5 HAYLOFT      syl:2 tier:5 [defn-opens-as-place,common] A loft or scaffold for hay.
+ 5 HERBARY      syl:2 tier:5 [defn-opens-as-place,common] A garden of herbs; a cottage garden. T. Warton.
+ 5 HERONRY      syl:2 tier:5 [defn-opens-as-place,common] A place where herons breed.
+ 5 HOSPICE      syl:2 tier:5 [place-where,french,common] A convent or monastery which is also a place of refuge or entertainment for travelers on some d
+ 5 INNYARD      syl:2 tier:5 [defn-opens-as-place,common] The yard adjoining an inn.
+ 5 KURSAAL      syl:2 tier:5 [defn-opens-as-place,common] A public hall or room, for the use of visitors at watering places and health resorts in Germany
+ 5 LUGSAIL      syl:2 tier:5 [defn-opens-as-place,common] A square sail bent upon a yard that hangs obliquely to the mast and is raised or lowered with t
+ 5 MOORAGE      syl:2 tier:5 [defn-opens-as-place,common] A place for mooring.
+ 5 OUTPORT      syl:2 tier:5 [defn-opens-as-place,common] A harbor or port at some distance from the chief town or seat of trade. Macaulay.
+ 5 PIGGERY      syl:2 tier:5 [defn-opens-as-place,common] A place where swine are kept.
+ 5 PINFOLD      syl:2 tier:4 [defn-opens-as-place,common] A place in which stray cattle or domestic animals are confined; a pound; a penfold. Shak. A par
+ 5 PINHOLD      syl:2 tier:5 [defn-opens-as-place,common] A place where a pin is fixed.
+ 5 POPEDOM      syl:3 tier:5 [defn-opens-as-place,common] The place, office, or dignity of the pope; papal dignity. Shak.
+ 5 RETTERY      syl:2 tier:5 [defn-opens-as-place,common] A place or establishment where flax is retted. See Ret. Ure.
+ 5 ROLLWAY      syl:2 tier:5 [defn-opens-as-place,common] A place prepared for rolling logs into a stream.
+ 5 SALTERN      syl:2 tier:5 [defn-opens-as-place,common] A building or place where salt is made by boiling or by evaporation; salt works.
+ 5 TANNERY      syl:2 tier:5 [defn-opens-as-place,common] A place where the work of tanning is carried on.
+ 5 TAPROOM      syl:2 tier:5 [defn-opens-as-place,common] A room where liquors are kept on tap; a barroom. The ambassador was put one night into a misera
+ 5 TOYSHOP      syl:2 tier:5 [defn-opens-as-place,common] A shop where toys are sold.
+ 5 TRIPERY      syl:2 tier:5 [defn-opens-as-place,common] A place where tripe is prepared or sold. London Quart. Rev.
+ 5 ABDITORY     syl:3 tier:5 [defn-opens-as-place,common] A place for hiding or preserving articles of value. Cowell.
+ 5 ALEHOUSE     syl:2 tier:4 [defn-opens-as-place,common] A house where ale is retailed; hence, a tippling house. Macaulay.
+ 5 ALGOLOGY     syl:3 tier:5 [defn-opens-as-place,common] The study or science of algæ or seaweeds.
+ 5 ALLEYWAY     syl:3 tier:5 [defn-opens-as-place,common] An alley.
+ 5 ANTEROOM     syl:2 tier:5 [defn-opens-as-place,common] A room before, or forming an entrance to, another; a waiting room.
+ 5 BALLROOM     syl:2 tier:5 [defn-opens-as-place,common] A room for balls or dancing.
+ 5 BARNYARD     syl:2 tier:4 [defn-opens-as-place,common] A yard belonging to a barn.
+ 5 BEEHOUSE     syl:2 tier:5 [defn-opens-as-place,common] A house for bees; an apiary.
+ 5 BERTHAGE     syl:2 tier:5 [defn-opens-as-place,common] A place for mooring vessels in a dock or harbor.
+ 5 CEMETERY     syl:3 tier:4 [defn-opens-as-place,common] A place or ground set apart for the burial of the dead; a graveyard; a churchyard; a necropolis
+ 5 CHAUNTER     syl:2 tier:5 [defn-opens-as-place,common] A street seller of ballads and other broadsides. [Slang, Eng.]
+ 5 CLUBROOM     syl:2 tier:5 [defn-opens-as-place,common] The apartment in which a club meets. Addison.
+ 5 COLLIERY     syl:2 tier:5 [defn-opens-as-place,common] The place where coal is dug; a coal mine, and the buildings, etc., belonging to it.
+ 5 COOKROOM     syl:2 tier:5 [defn-opens-as-place,common] A room for cookery; a kitchen; the galley or caboose of a ship. Sir W. Raleigh.
+ 5 CORNLOFT     syl:2 tier:5 [defn-opens-as-place,common] A loft for corn; a granary.
+ 5 COSTMARY     syl:2 tier:5 [defn-opens-as-place,common] A garden plant (Chrysanthemum Balsamita) having a strong balsamic smell, and nearly allied to t
+ 5 CREAMERY     syl:2 tier:5 [defn-opens-as-place,common] A place where butter and cheese are made, or where milk and cream are put up in cans for market
+ 5 DEBOUCHE     syl:3 tier:5 [defn-opens-as-place,common] A place for exit; an outlet; hence, a market for goods. The débouchés were ordered widened to a
+ 5 DOCKYARD     syl:2 tier:5 [defn-opens-as-place,common] A yard or storage place for all sorts of naval stores and timber for shipbuilding.
+ 5 DOMICILE     syl:2 tier:4 [defn-opens-as-place,common] An abode or mansion; a place of permanent residence, either of an individual or a family.
+ 5 DOORYARD     syl:2 tier:5 [defn-opens-as-place,common] A yard in front of a house or around the door of a house.
+ 5 DRAMSHOP     syl:2 tier:5 [defn-opens-as-place,common] A shop or barroom where spirits are sold by the dram.
+ 5 DRIVEWAY     syl:2 tier:5 [defn-opens-as-place,common] A passage or way along or through which a carriage may be driven.
+ 5 DUNGYARD     syl:2 tier:5 [defn-opens-as-place,common] A yard where dung is collected.
+ 5 DYEHOUSE     syl:2 tier:5 [defn-opens-as-place,common] A building in which dyeing is carried on.
+ 5 EXOSMOSE     syl:3 tier:4 [defn-opens-as-place,common] The passage of gases, vapors, or liquids thought membranes or porous media from within outward,
+ 5 FARMYARD     syl:2 tier:5 [defn-opens-as-place,common] The yard or inclosure attached to a barn, or the space inclosed by the farm buildings.
+ 5 FIRESIDE     syl:2 tier:4 [defn-opens-as-place,common] A place near the fire or hearth; home; domestic life or retirement.
+ 5 FORTRESS     syl:2 tier:3 [place-where,french,common] A fortified place; a large and permanent fortification, sometimes including a town; a fort; a c
+ 5 FOURNEAU     syl:2 tier:5 [defn-opens-as-place,common] The chamber of a mine in which the powder is placed.
+ 5 GINHOUSE     syl:2 tier:5 [defn-opens-as-place,common] A building where cotton is ginned.
+ 5 GROGSHOP     syl:2 tier:5 [defn-opens-as-place,common] A shop or room where strong liquors are sold and drunk; a dramshop.
+ 5 HATCHERY     syl:2 tier:5 [defn-opens-as-place,common] A house for hatching fish, etc.
+ 5 HATCHWAY     syl:2 tier:4 [defn-opens-as-place,common] A square or oblong opening in a deck or floor, affording passage from one deck or story to anot
+ 5 HENHOUSE     syl:2 tier:5 [defn-opens-as-place,common] A house or shelter for fowls.
+ 5 HENROOST     syl:2 tier:5 [defn-opens-as-place,common] A place where hens roost.
+ 5 HOTHOUSE     syl:2 tier:4 [defn-opens-as-place,common] A house kept warm to shelter tender plants and shrubs from the cold air; a place in which the p
+ 5 HUSTINGS     syl:2 tier:5 [defn-opens-as-place,common] A court formerly held in several cities of England; specif., a court held in London, before the
+ 5 LOCUTORY     syl:3 tier:5 [defn-opens-as-place,common] A room for conversation; especially, a room in monasteries, where the monks were allowed to con
+ 5 MADHOUSE     syl:2 tier:5 [defn-opens-as-place,common] A house where insane persons are confined; an insane asylum; a bedlam.
+ 5 NEWSROOM     syl:2 tier:5 [defn-opens-as-place,common] A room where news is collected and disseminated, or periodicals sold; a reading room supplied w
+ 5 OUTHOUSE     syl:2 tier:4 [defn-opens-as-place,common] A small house or building at a little distance from the main house; an outbuilding.
+ 5 PIGEONRY     syl:2 tier:5 [defn-opens-as-place,common] A place for pigeons; a dovecote.
+ 5 PLACITUM     syl:2 tier:5 [defn-opens-as-place,common] A public court or assembly in the Middle Ages, over which the sovereign president when a consul
+ 5 RABBITRY     syl:2 tier:5 [defn-opens-as-place,common] A place where rabbits are kept; especially, a collection of hutches for tame rabbits.
+ 5 REFINERY     syl:3 tier:5 [defn-opens-as-place,common] The building and apparatus for refining or purifying, esp. metals and sugar.
+ 5 SWANNERY     syl:2 tier:5 [defn-opens-as-place,common] A place where swans are bred. "The largest swannery in England." Encyc. Brit.
+ 5 SHIPYARD     syl:2 tier:5 [defn-opens-as-place,common] A yard, place, or inclosure where ships are built or repaired.
+ 5 SHOWROOM     syl:2 tier:5 [defn-opens-as-place,common] A room or apartment where a show is exhibited.
+ 5 SIDEWALK     syl:2 tier:5 [defn-opens-as-place,common] A walk for foot passengers at the side of a street or road; a foot pavement. [U.S.]
+ 5 SLOPSHOP     syl:2 tier:5 [defn-opens-as-place,common] A shop where slops. or ready-made clothes, are sold.
+ 5 SMELTERY     syl:2 tier:5 [defn-opens-as-place,common] A house or place for smelting.
+ 5 SMITHERY     syl:2 tier:5 [defn-opens-as-place,common] The workshop of a smith; a smithy or stithy.
+ 5 SNOWSHED     syl:1 tier:5 [defn-opens-as-place,common] A shelter to protect from snow, esp. a long roof over an exposed part of a railroad.
+ 5 SOLARIUM     syl:3 tier:4 [defn-opens-as-place,common] An apartment freely exposed to the sun; anciently, an apartment or inclosure on the roof of a h
+ 5 SPURGALL     syl:2 tier:5 [defn-opens-as-place,common] A place galled or excoriated by much using of the spur.
+ 5 STEMMERY     syl:2 tier:5 [defn-opens-as-place,common] A large building in which tobacco is stemmed. [U. S.] Bartlett.
+ 5 TAPHOUSE     syl:2 tier:5 [defn-opens-as-place,common] A house where liquors are retailed.
+ 5 TOWNHALL     syl:2 tier:5 [defn-opens-as-place,common] A public hall or building, belonging to a town, where the public offices are established, the t
+ 5 TOYHOUSE     syl:2 tier:5 [defn-opens-as-place,common] A house for children to play in or to play with; a playhouse.
+ 5 TREASURY     syl:2 tier:3 [defn-opens-as-place,common] A place or building in which stores of wealth are deposited; especially, a place where public r
+ 5 VICINAGE     syl:2 tier:5 [defn-opens-as-place,common] The place or places adjoining or near; neighborhood; vicinity; as, a jury must be of the vicina
+ 5 WARDROBE     syl:2 tier:5 [defn-opens-as-place,common] A room or apartment where clothes are kept, or wearing apparel is stored; a portable closet for
+ 5 WAREROOM     syl:2 tier:5 [defn-opens-as-place,common] A room in which goods are stored or exhibited for sale.
+ 5 WINDPIPE     syl:2 tier:3 [defn-opens-as-place,common] The passage for the breath from the larynx to the lungs; the trachea; the weasand. See Illust. 
+ 5 WOODHOLE     syl:2 tier:5 [defn-opens-as-place,common] A place where wood is stored.
+ 5 WORKSHOP     syl:2 tier:4 [defn-opens-as-place,common] A shop where any manufacture or handiwork is carried on.
+ 5 ALMSHOUSE    syl:2 tier:4 [defn-opens-as-place,common] A house appropriated for the use of the poor; a poorhouse.
+ 5 ARBORETUM    syl:3 tier:5 [defn-opens-as-place,common] A place in which a collection of rare trees and shrubs is cultivated for scientific or educatio
+ 5 BACKHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A building behind the main building. Specifically: A privy; a necessary.
+ 5 BAKEHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A house for baking; a bakery.
+ 5 BEERHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A house where malt liquors are sold; an alehouse.
+ 5 BLEACHERY    syl:2 tier:5 [defn-opens-as-place,common] A place or an establishment where bleaching is done.
+ 5 BOATHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A house for sheltering boats. Half the latticed boathouse hides. Wordsworth.
+ 5 BOOKSTAND    syl:2 tier:5 [defn-opens-as-place,common] A place or stand for the sale of books in the streets; a bookstall.
+ 5 BREWHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A house or building appropriated to brewing; a brewery.
+ 5 BRICKYARD    syl:2 tier:5 [defn-opens-as-place,common] A place where bricks are made, especially an inclosed place.
+ 5 BRIDEWELL    syl:3 tier:5 [defn-opens-as-place,common] A house of correction for the confinement of disorderly persons; -- so called from a hospital b
+ 5 BURGHMOTE    syl:2 tier:5 [defn-opens-as-place,common] A court or meeting of a burgh or borough; a borough court held three times yearly.
+ 5 CHOPHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A house where chops, etc., are sold; an eating house. The freedom of a chophouse. W. Irving.
+ 5 CLOAKROOM    syl:2 tier:5 [defn-opens-as-place,common] A room, attached to any place of public resort, where cloaks, overcoats, etc., may be deposited
+ 5 CLUBHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A house occupied by a club.
+ 5 COCOONERY    syl:3 tier:5 [defn-opens-as-place,common] A building or apartment for silkworms, when feeding and forming cocoons.
+ 5 COURTYARD    syl:2 tier:4 [defn-opens-as-place,common] A court or inclosure attached to a house.
+ 5 FARMHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A dwelling house on a farm; a farmer's residence.
+ 5 FLUNKYDOM    syl:2 tier:5 [defn-opens-as-place,common] The place or region of flunkies. C. Kingsley.
+ 5 GATEHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A house connected or associated with a gate.
+ 5 GILLHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A shop where gill is sold. Thee shall each alehouse, thee each gillhouse mourn. Pope.
+ 5 GRAVEYARD    syl:2 tier:5 [defn-opens-as-place,common] A yard or inclosure for the interment of the dead; a cemetery.
+ 5 GRILLROOM    syl:2 tier:5 [defn-opens-as-place,common] A room specially fitted for broiling food, esp. one in a restaurant, hotel, or clubhouse, arran
+ 5 GUARDROOM    syl:2 tier:5 [defn-opens-as-place,common] The room occupied by the guard during its term of duty; also, a room where prisoners are confin
+ 5 GUILDHALL    syl:2 tier:5 [defn-opens-as-place,common] The hall where a guild or corporation usually assembles; a townhall.
+ 5 HERMITAGE    syl:2 tier:5 [defn-opens-as-place,common] The habitation of a hermit; a secluded residence. Some forlorn and naked hermitage, Remote from
+ 5 INSECTARY    syl:3 tier:5 [defn-opens-as-place,common] A place for keeping living insects.  -- In`sec*ta"ri*um, n. Etym: [L.]
+ 5 LIGHTROOM    syl:2 tier:5 [defn-opens-as-place,common] A small room from which the magazine of a naval vessel is lighted, being separated from the mag
+ 5 MASTHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A building in which vessels' masts are shaped, fitted, etc.
+ 5 MONASTERY    syl:3 tier:3 [defn-opens-as-place,common] A house of religious retirement, or of secusion from ordinary temporal concerns, especially for
+ 5 NEATHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A building for the shelter of neat cattle. [Obs. or Prov. Eng.] Massinger.
+ 5 OSMOMETRY    syl:3 tier:5 [defn-opens-as-place,common] The study of osmose by means of the osmometer.
+ 5 OUTSTREET    syl:2 tier:5 [defn-opens-as-place,common] A street remote from the center of a town. Johnson.
+ 5 PESTHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A house or hospital for persons who are infected with any pestilential disease.
+ 5 PLAYHOUSE    syl:2 tier:4 [defn-opens-as-place,common] A building used for dramatic exhibitions; a theater. Shak.
+ 5 POORHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A dwelling for a number of paupers maintained at public expense; an almshouse; a workhouse.
+ 5 POSTHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A house established for the convenience of the post, where relays of horses can be obtained.
+ 5 PRINTSHOP    syl:2 tier:5 [defn-opens-as-place,common] A shop where prints are sold.
+ 5 PROMENADE    syl:3 tier:4 [defn-opens-as-place,common] A walk for pleasure, display, or exercise. Burke.
+ 5 RANCHERIA    syl:3 tier:5 [defn-opens-as-place,common] A dwelling place of a ranchero.
+ 5 RECLUSORY    syl:3 tier:5 [defn-opens-as-place,common] The habitation of a recluse; a hermitage.
+ 5 REFECTORY    syl:3 tier:5 [defn-opens-as-place,common] A room for refreshment; originally, a dining hall in monasteries or convents.
+ 5 SWAINMOTE    syl:2 tier:5 [defn-opens-as-place,common] A court held before the verders of the forest as judges, by the steward of the court, thrice ev
+ 5 SYMBOLICS    syl:2 tier:5 [defn-opens-as-place,common] The study of ancient symbols; esp. (Theol.),
+ 5 SHEBANDER    syl:2 tier:5 [defn-opens-as-place,common] A harbor master, or ruler of a port, in the East Indies. [Written also shebunder.]
+ 5 STACKYARD    syl:2 tier:5 [defn-opens-as-place,common] A yard or inclosure for stacks of hay or grain. A. Smith.
+ 5 STILLROOM    syl:2 tier:5 [defn-opens-as-place,common] A room for distilling.
+ 5 STOWBOARD    syl:2 tier:5 [defn-opens-as-place,common] A place into which rubbish is put. [Written also stowbord.]
+ 5 SUBCELLAR    syl:2 tier:5 [defn-opens-as-place,common] A cellar beneath another story wholly or partly underground; usually, a cellar under a cellar.
+ 5 TOLLHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A house occupied by a receiver of tolls.
+ 5 TOWNHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A building devoted to the public used of a town; a townhall.
+ 5 TURNHALLE    syl:2 tier:5 [defn-opens-as-place,common] A building used as a school of gymnastics.
+ 5 VESTIBULE    syl:2 tier:4 [defn-opens-as-place,common] The porch or entrance into a house; a hall or antechamber next the entrance; a lobby; a porch; 
+ 5 WOODHOUSE    syl:2 tier:5 [defn-opens-as-place,common] A house or shed in which wood is stored, and sheltered from the weather.
+ 5 WORKHOUSE    syl:2 tier:4 [defn-opens-as-place,common] A house where any manufacture is carried on; a workshop.
+ 5 ANTETEMPLE   syl:3 tier:5 [defn-opens-as-place,common] The portico, or narthex in an ancient temple or church.
+ 5 BAWDYHOUSE   syl:3 tier:5 [defn-opens-as-place,common] A house of prostitution; a house of ill fame; a brothel.
+ 5 BEDCHAMBER   syl:2 tier:4 [defn-opens-as-place,common] A chamber for a bed; an apartment form sleeping in. Shak. Lords of the bedchamber, eight office
+ 5 COFFEEROOM   syl:3 tier:5 [defn-opens-as-place,common] A public room where coffee and other refreshments may be obtained.
+ 5 COURTHOUSE   syl:2 tier:5 [defn-opens-as-place,common] A house in which established courts are held, or a house appropriated to courts and public meet
+ 5 DEMOGRAPHY   syl:3 tier:5 [defn-opens-as-place,common] The study of races, as to births, marriages, mortality, health, etc.  -- Dem`o*graph"ic, a.
+ 5 DIAPEDESIS   syl:4 tier:5 [defn-opens-as-place,french,common] The passage of the corpuscular elements of the blood from the blood vessels into the surroundin
+ 5 DISPENSARY   syl:3 tier:5 [defn-opens-as-place,common] A place where medicines are prepared and dispensed; esp., a place where the poor can obtain med
+ 5 DISTILLERY   syl:3 tier:5 [defn-opens-as-place,common] The building and works where distilling, esp. of alcoholic liquors, is carried on.
+ 5 GLASSHOUSE   syl:2 tier:5 [defn-opens-as-place,common] A house where glass is made; a commercial house that deals in glassware.
+ 5 GREENHOUSE   syl:2 tier:4 [defn-opens-as-place,common] A house in which tender plants are cultivated and sheltered from the weather.
+ 5 GUARDHOUSE   syl:2 tier:5 [defn-opens-as-place,common] A building which is occupied by the guard, and in which soldiers are confined for misconduct; h
+ 5 MARSHALSEA   syl:2 tier:5 [defn-opens-as-place,common] The court or seat of a marshal; hence, the prison in Southwark, belonging to the marshal of the
+ 5 PHEASANTRY   syl:2 tier:5 [defn-opens-as-place,common] A place for keeping and rearing pheasants. Gwilt.
+ 5 RENDEZVOUS   syl:2 tier:4 [defn-opens-as-place,common] A place appointed for a meeting, or at which persons customarily meet. An inn, the free rendezv
+ 5 SCHOOLROOM   syl:2 tier:5 [defn-opens-as-place,common] A room in which pupils are taught.
+ 5 SMOKEHOUSE   syl:2 tier:5 [defn-opens-as-place,common] A building where meat or fish is cured by subjecting it to a dense smoke.
+ 5 STAGEHOUSE   syl:2 tier:5 [defn-opens-as-place,common] A house where a stage regularly stops for passengers or a relay of horses.
+ 5 STATEHOUSE   syl:2 tier:5 [defn-opens-as-place,common] The building in which a State legislature holds its sessions; a State capitol. [U. S.]
+ 5 STERCORARY   syl:3 tier:5 [defn-opens-as-place,common] A place, properly secured from the weather, for containing dung.
+ 5 STILLHOUSE   syl:2 tier:5 [defn-opens-as-place,common] A house in which distillation is carried on; a distillery.
+ 5 STOREHOUSE   syl:2 tier:4 [defn-opens-as-place,common] A building for keeping goods of any kind, especially provisions; a magazine; a repository; a wa
+ 5 WATCHHOUSE   syl:2 tier:5 [defn-opens-as-place,common] A house in which a watch or guard is placed.
+ 5 ANTECHAMBER  syl:3 tier:4 [defn-opens-as-place,common] A chamber or apartment before the chief apartment and leading into it, in which persons wait fo
+ 5 COFFEEHOUSE  syl:3 tier:4 [defn-opens-as-place,common] A house of entertainment, where guests are supplied with coffee and other refreshments, and whe
+ 5 CUSTOMHOUSE  syl:2 tier:3 [defn-opens-as-place,common] The building where customs and duties are paid, and where vessels are entered or cleared. Custo
+ 5 ECHAUGUETTE  syl:3 tier:5 [defn-opens-as-place,common] A small chamber or place of protection for a sentinel, usually in the form of a projecting turr
+ 5 KITCHENETTE  syl:3 tier:5 [defn-opens-as-place,common] A room combining a very small kitchen and a pantry, with the kitchen conveniences compactly arr
+ 5 OUTBUILDING  syl:2 tier:4 [defn-opens-as-place,common] A building separate from, and subordinate to, the main house; an outhouse.
+ 5 PORTERHOUSE  syl:2 tier:5 [defn-opens-as-place,common] A house where porter is sold. Porterhouse steak, a steak cut from a sirloin of beet, including 
+ 5 RESERVATORY  syl:4 tier:5 [defn-opens-as-place,french,common] A place in which things are reserved or kept. Woodward.
+ 5 SCHOOLHOUSE  syl:2 tier:5 [defn-opens-as-place,common] A house appropriated for the use of a school or schools, or for instruction.
+ 5 UNDERGROUND  syl:3 tier:3 [defn-opens-as-place,common] The place or space beneath the surface of the ground; subterranean space. A spirit raised from 
+ 5 XENODOCHIUM  syl:4 tier:5 [defn-opens-as-place,french,common] A house for the reception of strangers. (b) In the Middle Ages, a room in a monastery for the r
+ 4 SPA          syl:1 tier:3 [place-where,common] A spring or mineral water; -- so called from a place of this name in Belgium.
+ 4 SPUT         syl:1 tier:5 [place-where,common] An annular reënforce, to strengthen a place where a hole is made.
+ 4 FIVES        syl:1 tier:4 [place-where,common] A kind of play with a ball against a wall, resembling tennis; - - so named because three fives,
+ 4 SERAI        syl:2 tier:5 [place-where,common] A palace; a seraglio; also, in the East, a place for the accommodation of travelers; a caravans
+ 4 AUMERY       syl:2 tier:5 [place-where,common] A form of Ambry, a closet; but confused with Almonry, as if a place for alms.
+ 4 EXHUME       syl:2 tier:4 [place-where,common] To dig out of the ground; to take out of a place of burial; to disinter. Mantell.
+ 4 HARBOR       syl:2 tier:2 [place-where,common] A station for rest and entertainment; a place of security and comfort; a refuge; a shelter. [A 
+ 4 GEHENNA      syl:2 tier:5 [place-where,common] The valley of Hinnom, near Jerusalem, where some of the Israelites sacrificed their children to
+ 4 INHABIT      syl:2 tier:2 [place-where,common] To live or dwell in; to occupy, as a place of settled residence; as, wild beasts inhabit the fo
+ 4 POTENCY      syl:2 tier:4 [place-where,common] The quality or state of being potent; physical or moral power; inherent strength; energy; abili
+ 4 SANCTUM      syl:2 tier:5 [place-where,common] A sacred place; hence, a place of retreat; a room reserved for personal use; as, an editor's sa
+ 4 SECRETE      syl:2 tier:3 [place-where,common] To deposit in a place of hiding; to hide; to conceal; as, to secrete stolen goods; to secrete o
+ 4 SHEBEEN      syl:2 tier:5 [place-where,common] A low public house; especially, a place where spirits and other excisable liquors are illegally
+ 4 TITLING      syl:2 tier:4 [place-where,common] (Zoöl.) (a) The hedge sparrow; -- called also titlene. Its nest often chosen by the cuckoo as a
+ 4 DISLODGE     syl:2 tier:4 [place-where,common] To drive from a lodge or place of rest; to remove from a place of quiet or repose; as, shells r
+ 4 DRUDGERY     syl:2 tier:4 [place-where,common] The act of drudging; disagreeable and wearisome labor; ignoble or slavish toil. The drudgery of
+ 4 PRINTING     syl:2 tier:2 [place-where,common] The act, art, or practice of impressing letters, characters, or figures on paper, cloth, or oth
+ 4 RESIDENT     syl:2 tier:3 [place-where,common] Dwelling, or having an abode, in a place for a continued length of time; residing on one's own 
+ 4 AMBROTYPE    syl:2 tier:5 [place-where,common] A picture taken on a place of prepared glass, in which the lights are represented in silver, an
+ 4 DEADHOUSE    syl:2 tier:5 [place-where,common] A morgue; a place for the temporary reception and exposure of dead bodies.
+ 4 FREQUENCY    syl:2 tier:3 [place-where,common] The condition of returning frequently; occurrence often repeated; common occurence; as, the fre
+ 4 PALEOLOGY    syl:4 tier:5 [defn-opens-as-place,common] The study or knowledge of antiquities, esp. of prehistoric antiquities; a discourse or treatise
+ 4 RESIDENCE    syl:2 tier:2 [place-where,common] The act or fact of residing, abiding, or dwelling in a place for some continuance of time; as, 
+ 4 SHEEPFOLD    syl:2 tier:5 [place-where,common] A fold or pen for sheep; a place where sheep are collected or confined.
+ 4 CURRICULUM   syl:3 tier:5 [place-where,common] A race course; a place for running.
+ 4 DEPOSITORY   syl:4 tier:4 [defn-opens-as-place,common] A place where anything is deposited for sale or keeping; as, warehouse is a depository for good
+ 4 LABORATORY   syl:4 tier:4 [place-where,french,common] The workroom of a chemist; also, a place devoted to experiments in any branch of natural scienc
+ 4 NEOSSOLOGY   syl:4 tier:5 [defn-opens-as-place,common] The study of young birds.
+ 4 REPOSITORY   syl:4 tier:4 [defn-opens-as-place,common] A place where things are or may be reposited, or laid up, for safety or preservation; a deposit
+ 4 REVESTIARY   syl:4 tier:5 [defn-opens-as-place,common] The apartment, in a church or temple, where the vestments, etc., are kept; -- now contracted in
+ 4 STRONGHOLD   syl:2 tier:4 [place-where,common] A fastness; a fort or fortress; fortfield place; a place of security.
+ 4 ANTEPORTICO  syl:4 tier:5 [defn-opens-as-place,common] An outer porch or vestibule.
+ 4 METOPOSCOPY  syl:4 tier:5 [defn-opens-as-place,common] The study of physiognomy; the art of discovering the character of persons by their features, or
+ 4 NICKELODEON  syl:4 tier:5 [defn-opens-as-place,common] A place of entertainment, as for moving picture exhibition, charging a fee or admission price o
+ 4 OBSERVATORY  syl:4 tier:5 [defn-opens-as-place,common] A place or building for making observations on the heavenly bodies. The new observatory in Gree
+ 4 RETINOSCOPY  syl:4 tier:5 [defn-opens-as-place,common] The study of the retina of the eye by means of the ophthalmoscope.

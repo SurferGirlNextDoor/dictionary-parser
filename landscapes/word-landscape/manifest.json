@@ -1,0 +1,778 @@
+{
+  "totalWords": 98860,
+  "coveredWords": 88863,
+  "obscureWords": 9997,
+  "coveragePercent": 89.9,
+  "categories": [
+    {
+      "id": "subject-agriculture",
+      "type": "subject",
+      "label": "Agriculture",
+      "wordCount": 52,
+      "file": "by-subject/agriculture.json"
+    },
+    {
+      "id": "subject-algebra",
+      "type": "subject",
+      "label": "Algebra",
+      "wordCount": 69,
+      "file": "by-subject/algebra.json"
+    },
+    {
+      "id": "subject-anatomy",
+      "type": "subject",
+      "label": "Anatomy",
+      "wordCount": 1978,
+      "file": "by-subject/anatomy.json"
+    },
+    {
+      "id": "subject-antiquity",
+      "type": "subject",
+      "label": "Antiquity",
+      "wordCount": 303,
+      "file": "by-subject/antiquity.json"
+    },
+    {
+      "id": "subject-architecture",
+      "type": "subject",
+      "label": "Architecture",
+      "wordCount": 898,
+      "file": "by-subject/architecture.json"
+    },
+    {
+      "id": "subject-arithmetic",
+      "type": "subject",
+      "label": "Arithmetic",
+      "wordCount": 47,
+      "file": "by-subject/arithmetic.json"
+    },
+    {
+      "id": "subject-astrology",
+      "type": "subject",
+      "label": "Astrology",
+      "wordCount": 46,
+      "file": "by-subject/astrology.json"
+    },
+    {
+      "id": "subject-astronomy",
+      "type": "subject",
+      "label": "Astronomy",
+      "wordCount": 415,
+      "file": "by-subject/astronomy.json"
+    },
+    {
+      "id": "subject-biology",
+      "type": "subject",
+      "label": "Biology",
+      "wordCount": 911,
+      "file": "by-subject/biology.json"
+    },
+    {
+      "id": "subject-botany",
+      "type": "subject",
+      "label": "Botany",
+      "wordCount": 5039,
+      "file": "by-subject/botany.json"
+    },
+    {
+      "id": "subject-carpentry",
+      "type": "subject",
+      "label": "Carpentry",
+      "wordCount": 104,
+      "file": "by-subject/carpentry.json"
+    },
+    {
+      "id": "subject-chemistry",
+      "type": "subject",
+      "label": "Chemistry",
+      "wordCount": 3398,
+      "file": "by-subject/chemistry.json"
+    },
+    {
+      "id": "subject-commerce",
+      "type": "subject",
+      "label": "Commerce",
+      "wordCount": 190,
+      "file": "by-subject/commerce.json"
+    },
+    {
+      "id": "subject-conchology",
+      "type": "subject",
+      "label": "Conchology",
+      "wordCount": 7,
+      "file": "by-subject/conchology.json"
+    },
+    {
+      "id": "subject-crystallography",
+      "type": "subject",
+      "label": "Crystallography",
+      "wordCount": 130,
+      "file": "by-subject/crystallography.json"
+    },
+    {
+      "id": "subject-dyeing",
+      "type": "subject",
+      "label": "Dyeing",
+      "wordCount": 1,
+      "file": "by-subject/dyeing.json"
+    },
+    {
+      "id": "subject-ecclesiastical",
+      "type": "subject",
+      "label": "Ecclesiastical",
+      "wordCount": 529,
+      "file": "by-subject/ecclesiastical.json"
+    },
+    {
+      "id": "subject-electricity",
+      "type": "subject",
+      "label": "Electricity",
+      "wordCount": 254,
+      "file": "by-subject/electricity.json"
+    },
+    {
+      "id": "subject-engineering",
+      "type": "subject",
+      "label": "Engineering",
+      "wordCount": 105,
+      "file": "by-subject/engineering.json"
+    },
+    {
+      "id": "subject-ethnology",
+      "type": "subject",
+      "label": "Ethnology",
+      "wordCount": 167,
+      "file": "by-subject/ethnology.json"
+    },
+    {
+      "id": "subject-feudal-law",
+      "type": "subject",
+      "label": "Feudal Law",
+      "wordCount": 18,
+      "file": "by-subject/feudal-law.json"
+    },
+    {
+      "id": "subject-fortification",
+      "type": "subject",
+      "label": "Fortification",
+      "wordCount": 157,
+      "file": "by-subject/fortification.json"
+    },
+    {
+      "id": "subject-geography",
+      "type": "subject",
+      "label": "Geography",
+      "wordCount": 78,
+      "file": "by-subject/geography.json"
+    },
+    {
+      "id": "subject-geology",
+      "type": "subject",
+      "label": "Geology",
+      "wordCount": 424,
+      "file": "by-subject/geology.json"
+    },
+    {
+      "id": "subject-geometry",
+      "type": "subject",
+      "label": "Geometry",
+      "wordCount": 378,
+      "file": "by-subject/geometry.json"
+    },
+    {
+      "id": "subject-grammar",
+      "type": "subject",
+      "label": "Grammar",
+      "wordCount": 298,
+      "file": "by-subject/grammar.json"
+    },
+    {
+      "id": "subject-gunnery",
+      "type": "subject",
+      "label": "Gunnery",
+      "wordCount": 62,
+      "file": "by-subject/gunnery.json"
+    },
+    {
+      "id": "subject-heraldry",
+      "type": "subject",
+      "label": "Heraldry",
+      "wordCount": 382,
+      "file": "by-subject/heraldry.json"
+    },
+    {
+      "id": "subject-horticulture",
+      "type": "subject",
+      "label": "Horticulture",
+      "wordCount": 36,
+      "file": "by-subject/horticulture.json"
+    },
+    {
+      "id": "subject-hydraulics",
+      "type": "subject",
+      "label": "Hydraulics",
+      "wordCount": 14,
+      "file": "by-subject/hydraulics.json"
+    },
+    {
+      "id": "subject-law",
+      "type": "subject",
+      "label": "Law",
+      "wordCount": 73,
+      "file": "by-subject/law.json"
+    },
+    {
+      "id": "subject-logic",
+      "type": "subject",
+      "label": "Logic",
+      "wordCount": 4,
+      "file": "by-subject/logic.json"
+    },
+    {
+      "id": "subject-machinery",
+      "type": "subject",
+      "label": "Machinery",
+      "wordCount": 373,
+      "file": "by-subject/machinery.json"
+    },
+    {
+      "id": "subject-manege",
+      "type": "subject",
+      "label": "Manege",
+      "wordCount": 53,
+      "file": "by-subject/manege.json"
+    },
+    {
+      "id": "subject-mathematics",
+      "type": "subject",
+      "label": "Mathematics",
+      "wordCount": 406,
+      "file": "by-subject/mathematics.json"
+    },
+    {
+      "id": "subject-mechanics",
+      "type": "subject",
+      "label": "Mechanics",
+      "wordCount": 285,
+      "file": "by-subject/mechanics.json"
+    },
+    {
+      "id": "subject-medicine",
+      "type": "subject",
+      "label": "Medicine",
+      "wordCount": 2348,
+      "file": "by-subject/medicine.json"
+    },
+    {
+      "id": "subject-metallurgy",
+      "type": "subject",
+      "label": "Metallurgy",
+      "wordCount": 135,
+      "file": "by-subject/metallurgy.json"
+    },
+    {
+      "id": "subject-metaphysics",
+      "type": "subject",
+      "label": "Metaphysics",
+      "wordCount": 88,
+      "file": "by-subject/metaphysics.json"
+    },
+    {
+      "id": "subject-meteorology",
+      "type": "subject",
+      "label": "Meteorology",
+      "wordCount": 44,
+      "file": "by-subject/meteorology.json"
+    },
+    {
+      "id": "subject-military",
+      "type": "subject",
+      "label": "Military",
+      "wordCount": 562,
+      "file": "by-subject/military.json"
+    },
+    {
+      "id": "subject-mineralogy",
+      "type": "subject",
+      "label": "Mineralogy",
+      "wordCount": 1060,
+      "file": "by-subject/mineralogy.json"
+    },
+    {
+      "id": "subject-mining",
+      "type": "subject",
+      "label": "Mining",
+      "wordCount": 21,
+      "file": "by-subject/mining.json"
+    },
+    {
+      "id": "subject-music",
+      "type": "subject",
+      "label": "Music",
+      "wordCount": 873,
+      "file": "by-subject/music.json"
+    },
+    {
+      "id": "subject-mythology",
+      "type": "subject",
+      "label": "Mythology",
+      "wordCount": 218,
+      "file": "by-subject/mythology.json"
+    },
+    {
+      "id": "subject-nautical",
+      "type": "subject",
+      "label": "Nautical",
+      "wordCount": 1281,
+      "file": "by-subject/nautical.json"
+    },
+    {
+      "id": "subject-navigation",
+      "type": "subject",
+      "label": "Navigation",
+      "wordCount": 77,
+      "file": "by-subject/navigation.json"
+    },
+    {
+      "id": "subject-numismatics",
+      "type": "subject",
+      "label": "Numismatics",
+      "wordCount": 11,
+      "file": "by-subject/numismatics.json"
+    },
+    {
+      "id": "subject-optics",
+      "type": "subject",
+      "label": "Optics",
+      "wordCount": 120,
+      "file": "by-subject/optics.json"
+    },
+    {
+      "id": "subject-painting",
+      "type": "subject",
+      "label": "Painting",
+      "wordCount": 75,
+      "file": "by-subject/painting.json"
+    },
+    {
+      "id": "subject-paleontology",
+      "type": "subject",
+      "label": "Paleontology",
+      "wordCount": 283,
+      "file": "by-subject/paleontology.json"
+    },
+    {
+      "id": "subject-pathology",
+      "type": "subject",
+      "label": "Pathology",
+      "wordCount": 6,
+      "file": "by-subject/pathology.json"
+    },
+    {
+      "id": "subject-pharmacy",
+      "type": "subject",
+      "label": "Pharmacy",
+      "wordCount": 43,
+      "file": "by-subject/pharmacy.json"
+    },
+    {
+      "id": "subject-philology",
+      "type": "subject",
+      "label": "Philology",
+      "wordCount": 23,
+      "file": "by-subject/philology.json"
+    },
+    {
+      "id": "subject-philosophy",
+      "type": "subject",
+      "label": "Philosophy",
+      "wordCount": 50,
+      "file": "by-subject/philosophy.json"
+    },
+    {
+      "id": "subject-phonetics",
+      "type": "subject",
+      "label": "Phonetics",
+      "wordCount": 48,
+      "file": "by-subject/phonetics.json"
+    },
+    {
+      "id": "subject-photography",
+      "type": "subject",
+      "label": "Photography",
+      "wordCount": 74,
+      "file": "by-subject/photography.json"
+    },
+    {
+      "id": "subject-phrenology",
+      "type": "subject",
+      "label": "Phrenology",
+      "wordCount": 3,
+      "file": "by-subject/phrenology.json"
+    },
+    {
+      "id": "subject-physics",
+      "type": "subject",
+      "label": "Physics",
+      "wordCount": 51,
+      "file": "by-subject/physics.json"
+    },
+    {
+      "id": "subject-physiology",
+      "type": "subject",
+      "label": "Physiology",
+      "wordCount": 891,
+      "file": "by-subject/physiology.json"
+    },
+    {
+      "id": "subject-printing",
+      "type": "subject",
+      "label": "Printing",
+      "wordCount": 183,
+      "file": "by-subject/printing.json"
+    },
+    {
+      "id": "subject-pyrotechnics",
+      "type": "subject",
+      "label": "Pyrotechnics",
+      "wordCount": 5,
+      "file": "by-subject/pyrotechnics.json"
+    },
+    {
+      "id": "subject-rare",
+      "type": "subject",
+      "label": "Rare",
+      "wordCount": 958,
+      "file": "by-subject/rare.json"
+    },
+    {
+      "id": "subject-rhetoric",
+      "type": "subject",
+      "label": "Rhetoric",
+      "wordCount": 149,
+      "file": "by-subject/rhetoric.json"
+    },
+    {
+      "id": "subject-scripture",
+      "type": "subject",
+      "label": "Scripture",
+      "wordCount": 65,
+      "file": "by-subject/scripture.json"
+    },
+    {
+      "id": "subject-sculpture",
+      "type": "subject",
+      "label": "Sculpture",
+      "wordCount": 17,
+      "file": "by-subject/sculpture.json"
+    },
+    {
+      "id": "subject-surgery",
+      "type": "subject",
+      "label": "Surgery",
+      "wordCount": 221,
+      "file": "by-subject/surgery.json"
+    },
+    {
+      "id": "subject-surveying",
+      "type": "subject",
+      "label": "Surveying",
+      "wordCount": 39,
+      "file": "by-subject/surveying.json"
+    },
+    {
+      "id": "subject-telegraphy",
+      "type": "subject",
+      "label": "Telegraphy",
+      "wordCount": 14,
+      "file": "by-subject/telegraphy.json"
+    },
+    {
+      "id": "subject-theology",
+      "type": "subject",
+      "label": "Theology",
+      "wordCount": 141,
+      "file": "by-subject/theology.json"
+    },
+    {
+      "id": "subject-trigonometry",
+      "type": "subject",
+      "label": "Trigonometry",
+      "wordCount": 11,
+      "file": "by-subject/trigonometry.json"
+    },
+    {
+      "id": "subject-typography",
+      "type": "subject",
+      "label": "Typography",
+      "wordCount": 7,
+      "file": "by-subject/typography.json"
+    },
+    {
+      "id": "subject-zoology",
+      "type": "subject",
+      "label": "Zoology",
+      "wordCount": 30,
+      "file": "by-subject/zoology.json"
+    },
+    {
+      "id": "etymology-anglo-saxon",
+      "type": "etymology",
+      "label": "Anglo-Saxon",
+      "wordCount": 3250,
+      "file": "by-etymology/anglo-saxon.json"
+    },
+    {
+      "id": "etymology-danish",
+      "type": "etymology",
+      "label": "Danish",
+      "wordCount": 1276,
+      "file": "by-etymology/danish.json"
+    },
+    {
+      "id": "etymology-french",
+      "type": "etymology",
+      "label": "French",
+      "wordCount": 10154,
+      "file": "by-etymology/french.json"
+    },
+    {
+      "id": "etymology-gaelic",
+      "type": "etymology",
+      "label": "Gaelic",
+      "wordCount": 288,
+      "file": "by-etymology/gaelic.json"
+    },
+    {
+      "id": "etymology-german",
+      "type": "etymology",
+      "label": "German",
+      "wordCount": 1482,
+      "file": "by-etymology/german.json"
+    },
+    {
+      "id": "etymology-gothic",
+      "type": "etymology",
+      "label": "Gothic",
+      "wordCount": 766,
+      "file": "by-etymology/gothic.json"
+    },
+    {
+      "id": "etymology-greek",
+      "type": "etymology",
+      "label": "Greek",
+      "wordCount": 8924,
+      "file": "by-etymology/greek.json"
+    },
+    {
+      "id": "etymology-hebrew",
+      "type": "etymology",
+      "label": "Hebrew",
+      "wordCount": 111,
+      "file": "by-etymology/hebrew.json"
+    },
+    {
+      "id": "etymology-icelandic",
+      "type": "etymology",
+      "label": "Icelandic",
+      "wordCount": 1764,
+      "file": "by-etymology/icelandic.json"
+    },
+    {
+      "id": "etymology-irish",
+      "type": "etymology",
+      "label": "Irish",
+      "wordCount": 256,
+      "file": "by-etymology/irish.json"
+    },
+    {
+      "id": "etymology-italian",
+      "type": "etymology",
+      "label": "Italian",
+      "wordCount": 1191,
+      "file": "by-etymology/italian.json"
+    },
+    {
+      "id": "etymology-japanese",
+      "type": "etymology",
+      "label": "Japanese",
+      "wordCount": 5,
+      "file": "by-etymology/japanese.json"
+    },
+    {
+      "id": "etymology-latin",
+      "type": "etymology",
+      "label": "Latin",
+      "wordCount": 22510,
+      "file": "by-etymology/latin.json"
+    },
+    {
+      "id": "etymology-norwegian",
+      "type": "etymology",
+      "label": "Norwegian",
+      "wordCount": 2,
+      "file": "by-etymology/norwegian.json"
+    },
+    {
+      "id": "etymology-persian",
+      "type": "etymology",
+      "label": "Persian",
+      "wordCount": 128,
+      "file": "by-etymology/persian.json"
+    },
+    {
+      "id": "etymology-portuguese",
+      "type": "etymology",
+      "label": "Portuguese",
+      "wordCount": 2,
+      "file": "by-etymology/portuguese.json"
+    },
+    {
+      "id": "etymology-provencal",
+      "type": "etymology",
+      "label": "Provençal",
+      "wordCount": 261,
+      "file": "by-etymology/provencal.json"
+    },
+    {
+      "id": "etymology-romance",
+      "type": "etymology",
+      "label": "Romance",
+      "wordCount": 90,
+      "file": "by-etymology/romance.json"
+    },
+    {
+      "id": "etymology-russian",
+      "type": "etymology",
+      "label": "Russian",
+      "wordCount": 171,
+      "file": "by-etymology/russian.json"
+    },
+    {
+      "id": "etymology-sanskrit",
+      "type": "etymology",
+      "label": "Sanskrit",
+      "wordCount": 448,
+      "file": "by-etymology/sanskrit.json"
+    },
+    {
+      "id": "etymology-saxon",
+      "type": "etymology",
+      "label": "Saxon",
+      "wordCount": 1,
+      "file": "by-etymology/saxon.json"
+    },
+    {
+      "id": "etymology-slavonic",
+      "type": "etymology",
+      "label": "Slavonic",
+      "wordCount": 6,
+      "file": "by-etymology/slavonic.json"
+    },
+    {
+      "id": "etymology-spanish",
+      "type": "etymology",
+      "label": "Spanish",
+      "wordCount": 837,
+      "file": "by-etymology/spanish.json"
+    },
+    {
+      "id": "etymology-swedish",
+      "type": "etymology",
+      "label": "Swedish",
+      "wordCount": 1309,
+      "file": "by-etymology/swedish.json"
+    },
+    {
+      "id": "etymology-teutonic",
+      "type": "etymology",
+      "label": "Teutonic",
+      "wordCount": 1,
+      "file": "by-etymology/teutonic.json"
+    },
+    {
+      "id": "etymology-turkish",
+      "type": "etymology",
+      "label": "Turkish",
+      "wordCount": 61,
+      "file": "by-etymology/turkish.json"
+    },
+    {
+      "id": "etymology-welsh",
+      "type": "etymology",
+      "label": "Welsh",
+      "wordCount": 356,
+      "file": "by-etymology/welsh.json"
+    },
+    {
+      "id": "multi-word-headwords",
+      "type": "multi-word-headword",
+      "label": "Multi-word Headwords",
+      "wordCount": 2875,
+      "file": "multi-word-headwords.json"
+    },
+    {
+      "id": "under-tagged-technical",
+      "type": "under-tagged-technical",
+      "label": "Under-tagged Technical Words",
+      "wordCount": 7127,
+      "file": "under-tagged-technical.json"
+    },
+    {
+      "id": "prefixes-and-combining-forms",
+      "type": "prefix-or-combining-form",
+      "label": "Prefixes & Combining Forms",
+      "wordCount": 266,
+      "file": "prefixes-and-combining-forms.json"
+    },
+    {
+      "id": "feeling-words",
+      "type": "feeling-word",
+      "label": "Feeling Words",
+      "wordCount": 552,
+      "file": "feeling-words.json"
+    },
+    {
+      "id": "feeling-words-inferred",
+      "type": "feeling-word-inferred",
+      "label": "Feeling Words (inferred)",
+      "wordCount": 244,
+      "file": "feeling-words-inferred.json"
+    },
+    {
+      "id": "hyphenated-compounds",
+      "type": "hyphenated-compound",
+      "label": "Hyphenated Compounds",
+      "wordCount": 3170,
+      "file": "hyphenated-compounds.json"
+    },
+    {
+      "id": "closed-compounds",
+      "type": "closed-compound",
+      "label": "Closed Compounds",
+      "wordCount": 2154,
+      "file": "closed-compounds.json"
+    },
+    {
+      "id": "archaic-or-cross-reference",
+      "type": "archaic-or-cross-reference",
+      "label": "Archaic, Rare & Cross-Reference Words",
+      "wordCount": 39299,
+      "file": "archaic-or-cross-reference.json"
+    },
+    {
+      "id": "dialect-or-colloquial",
+      "type": "dialect-or-colloquial",
+      "label": "Dialect, Regional & Colloquial Words",
+      "wordCount": 2686,
+      "file": "dialect-or-colloquial.json"
+    },
+    {
+      "id": "obscure",
+      "type": "obscure",
+      "label": "Obscure (uncategorized)",
+      "wordCount": 9997,
+      "file": "obscure.json"
+    }
+  ]
+}
